@@ -1,0 +1,9 @@
+# Compiled binaries
+dpi_engine
+dpi_engine_local
+
+# Packet capture files
+*.pcap
+
+# macOS
+.DS_Store
